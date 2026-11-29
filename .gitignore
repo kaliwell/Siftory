@@ -57,3 +57,4 @@ Thumbs.db
 
 # Local verification archive; delivered separately for binary distribution
 /legal/covered-source/*.zip
+/target/

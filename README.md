@@ -1,5 +1,18 @@
 # Siftory · 寻藏
 
+## Rust + GPUI 开发分支
+
+本分支从 Siftory Alpha 43 开始迁移。当前 Rust 预览程序可独立打开和关闭原生窗口。素材库读取、搜索和扫描功能仍在原版中。
+
+在装有 Rust MSVC 工具链、Visual Studio C++ 生成工具和 Windows SDK 的 Windows x64 环境，从仓库根目录运行：
+
+```powershell
+cargo run --locked
+```
+
+Cargo 入口为 [rust-app/main.rs](rust-app/main.rs)。以下为 Alpha 43 原版说明。
+
+
 **本地优先的图片、视频检索与素材管理桌面软件。** 将参考图片拖入窗口，在已建立索引的素材库中寻找相似候选，再打开原文件或所在文件夹。
 
 **Windows x64 · Alpha 测试版 · Apache-2.0**
